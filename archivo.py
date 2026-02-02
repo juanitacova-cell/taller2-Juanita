@@ -7,3 +7,7 @@ matriz=np.array([
 
 suma_filas = matriz.sum(axis=1)
 print("Suma por filas:", suma_filas)
+
+#Cambio PAULA
+suma_columnas = matriz.sum(axis=0)
+print("Suma por filas:", suma_columnas)
