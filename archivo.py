@@ -7,3 +7,9 @@ matriz=np.array([
 
 suma_filas = matriz.sum(axis=1)
 print("Suma por filas:", suma_filas)
+
+suma_columnas = matriz.sum(axis=0)
+print("Suma por filas:", suma_columnas)
+
+
+transpuesta = matriz.T
